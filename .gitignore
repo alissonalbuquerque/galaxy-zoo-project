@@ -1,0 +1,36 @@
+# Arquivos compactados
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# Arquivos de imagem
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.webp
+*.tiff
+*.svg
+
+# Arquivos .csv by Kaggle
+data/input/galaxy-zoo-the-galaxy-challenge/*.csv
+
+# Arquivos Python compilados
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Arquivos temporários
+*.log
+*.tmp
+
+# Configurações locais
+.env

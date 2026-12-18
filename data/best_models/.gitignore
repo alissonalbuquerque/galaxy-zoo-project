@@ -1,0 +1,5 @@
+# Modelos e pesos PyTorch
+*.pth
+*.pt
+*.ckpt
+*.pt2

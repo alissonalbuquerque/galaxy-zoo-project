@@ -1,0 +1,8 @@
+# Arquivos compactados
+*.zip
+
+# Arquivos de imagem
+*.jpg
+
+# Arquivos .csv by Kaggle
+*.csv
